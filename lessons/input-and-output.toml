@@ -1,0 +1,104 @@
+title = "Input and output"
+summary = "How we put information into a computer, and how it gives it back."
+order = 2
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Input device"
+url = "https://en.wikipedia.org/wiki/Input_device"
+
+[[source]]
+title = "Wikipedia: Output device"
+url = "https://en.wikipedia.org/wiki/Output_device"
+
+[[step]]
+title = "Input: in"
+text = "An input device is something you use to put information into a computer. When you press a key on a keyboard, the information goes into the computer."
+
+[step.check]
+prompt = "Which of these is an input device?"
+answer = "A keyboard"
+wrong = ["A printer", "A monitor", "Speakers"]
+why = "You type on a keyboard to put information in."
+
+[[step]]
+title = "More inputs"
+text = "A mouse, a microphone, a camera, a scanner and a joystick are input devices too."
+
+[step.check]
+prompt = "You talk to a computer. Which input device takes in your voice?"
+answer = "A microphone"
+wrong = ["A printer", "A screen", "A mouse"]
+why = "A microphone takes in sound."
+
+[[step]]
+title = "Output: out"
+text = "An output device gives information back from the computer in a way people can see, hear or feel. A screen, called a monitor, shows pictures and words. A printer puts them on paper."
+
+[step.check]
+prompt = "Which of these is an output device?"
+answer = "A printer"
+wrong = ["A mouse", "A keyboard", "A microphone"]
+why = "A printer gives information out on paper."
+
+[[step]]
+kind = "example"
+title = "In, then out"
+text = "You type a letter on the keyboard (input). The letter appears on the screen (output)."
+
+[[step]]
+kind = "fact"
+title = "Kinds of output"
+text = "Output can be text, pictures, sound, video, or something you feel by touch."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Is a mouse input or output?"
+answer = "Input"
+wrong = ["Output"]
+why = "You move and click a mouse to put information in."
+
+[[practice.question]]
+prompt = "Is a monitor input or output?"
+answer = "Output"
+wrong = ["Input"]
+why = "A monitor shows information from the computer."
+
+[[practice.question]]
+prompt = "Is a printer input or output?"
+answer = "Output"
+wrong = ["Input"]
+why = "A printer puts information on paper."
+
+[[practice.question]]
+prompt = "Is a camera input or output?"
+answer = "Input"
+wrong = ["Output"]
+why = "A camera takes in pictures for the computer."
+
+[[practice.question]]
+prompt = "Is a scanner input or output?"
+answer = "Input"
+wrong = ["Output"]
+why = "A scanner takes in a page and turns it into data."
+
+[[practice.question]]
+prompt = "Which device would you use to hear music from a computer?"
+answer = "Speakers"
+wrong = ["A keyboard", "A scanner", "A joystick"]
+why = "Speakers give out sound, so they are output."
+
+[[practice.question]]
+prompt = "Which of these is an input device for playing games?"
+answer = "A joystick"
+wrong = ["A printer", "A monitor", "Speakers"]
+why = "You move a joystick to control the game."
+
+[[practice.question]]
+kind = "type"
+prompt = "A device that puts information into a computer is an ... device."
+answer = "input"
+why = "Input means in."

@@ -1,0 +1,117 @@
+title = "Binary: counting with 0 and 1"
+summary = "Computers store everything using just two digits."
+order = 3
+stage = "Going further"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Binary number"
+url = "https://en.wikipedia.org/wiki/Binary_number"
+
+[[source]]
+title = "Wikipedia: Byte"
+url = "https://en.wikipedia.org/wiki/Byte"
+
+[[step]]
+title = "Two digits"
+text = "We usually count with ten digits, 0 to 9. Binary uses only two: 0 and 1. Almost all computers today work in binary."
+
+[step.check]
+prompt = "Which digits does binary use?"
+answer = "0 and 1"
+wrong = ["0 to 9", "1 and 2", "Only 1"]
+why = "Binary uses just two digits, 0 and 1."
+
+[[step]]
+title = "Counting in binary"
+text = "In binary, 0 is 0 and 1 is 1. There is no digit 2, so two is written 10. Then three is 11, and four is 100."
+
+[step.check]
+kind = "type"
+prompt = "How is two written in binary?"
+answer = "10"
+why = "There is no digit 2, so two is written 10."
+
+[[step]]
+kind = "example"
+title = "Each place doubles"
+text = "In our numbers, each place is worth ten times the one to its right: ones, tens, hundreds. In binary each place is worth two times: ones, twos, fours, eights. So 101 is one four and one one: 5."
+
+[step.check]
+prompt = "What is binary 11 in our numbers?"
+answer = "3"
+wrong = ["11", "2", "4"]
+why = "One two and one one: 2 + 1 = 3."
+
+[[step]]
+title = "Bits and bytes"
+text = "Each binary digit is called a bit. A byte is a group of bits, usually eight."
+
+[step.check]
+prompt = "How many bits are in a byte, usually?"
+answer = "8"
+wrong = ["2", "10", "100"]
+why = "A byte commonly has eight bits."
+
+[[step]]
+kind = "fact"
+title = "Why two?"
+text = "Binary is easy to build into electronic circuits. That is why almost all modern computers use it."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+kind = "type"
+prompt = "How is three written in binary?"
+answer = "11"
+why = "Two is 10, so three is 11."
+
+[[practice.question]]
+kind = "type"
+prompt = "How is four written in binary?"
+answer = "100"
+why = "Four is one four, no twos and no ones: 100."
+
+[[practice.question]]
+prompt = "What is binary 101 in our numbers?"
+answer = "5"
+wrong = ["101", "3", "6"]
+why = "One four and one one: 4 + 1 = 5."
+
+[[practice.question]]
+prompt = "What is binary 110 in our numbers?"
+answer = "6"
+wrong = ["110", "5", "3"]
+why = "One four and one two: 4 + 2 = 6."
+
+[[practice.question]]
+prompt = "What is one binary digit called?"
+answer = "A bit"
+wrong = ["A byte", "A block", "A ten"]
+why = "Bit is short for binary digit."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these binary numbers in counting order, smallest first."
+items = ["1", "10", "11", "100", "101"]
+why = "That is one, two, three, four and five."
+
+[[practice.question]]
+prompt = "What is binary 111 in our numbers?"
+answer = "7"
+wrong = ["111", "6", "3"]
+why = "4 + 2 + 1 = 7."
+
+[[practice.question]]
+prompt = "Which of these could be a binary number?"
+answer = "1011"
+wrong = ["1021", "1234", "19"]
+why = "Binary uses only the digits 0 and 1."
+
+[[practice.question]]
+kind = "type"
+prompt = "A group of eight bits is usually called a ..."
+answer = "byte"
+accept = ["a byte"]
+why = "A byte commonly has eight bits."

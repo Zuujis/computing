@@ -1,0 +1,100 @@
+title = "Algorithms: steps in order"
+summary = "Clear steps, in the right order, that anyone can follow."
+order = 1
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Algorithm"
+url = "https://en.wikipedia.org/wiki/Algorithm"
+
+[[step]]
+title = "A list of steps"
+text = "An algorithm is a set of clear steps that tells you exactly what to do, one after another. A recipe is an algorithm. So is every computer program."
+
+[step.check]
+prompt = "Which of these is an algorithm?"
+answer = "A recipe for pancakes"
+wrong = ["A picture of a cake", "The word cake", "A cake"]
+why = "A recipe is a list of steps to follow."
+
+[[step]]
+title = "Order matters"
+text = "The steps must be in the right order. To brush your teeth you put toothpaste on the brush before you brush, not after."
+
+[step.check]
+kind = "order"
+prompt = "Put these steps in order to make toast."
+items = ["Put bread in the toaster", "Turn the toaster on", "Take the toast out", "Spread the butter"]
+why = "The bread goes in before it can toast, and butter goes on at the end."
+
+[[step]]
+kind = "example"
+title = "Computers or people"
+text = "An algorithm can be followed by a computer or by a person. Each step must be exact, so there is no guessing."
+
+[[step]]
+title = "It must stop"
+text = "A good algorithm finishes. A program only counts as an algorithm if it stops in the end."
+
+[step.check]
+prompt = "Which set of steps is an algorithm?"
+answer = "Count from 1 to 10, then stop"
+wrong = ["Count forever and never stop", "Do something nice"]
+why = "Its steps are clear and it finishes."
+
+[[step]]
+kind = "fact"
+title = "Very old idea"
+text = "People have written down step-by-step ways to solve math problems for thousands of years, long before computers."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What is an algorithm?"
+answer = "Clear steps to follow in order"
+wrong = ["A kind of computer", "A picture", "A type of number"]
+why = "An algorithm is a set of steps that says exactly what to do."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these steps in order to plant a seed."
+items = ["Dig a small hole", "Drop the seed in", "Cover it with soil", "Water it"]
+why = "You need a hole before the seed, and soil over it before watering."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these steps in order to wash your hands."
+items = ["Wet your hands", "Rub on soap", "Rinse the soap off", "Dry your hands"]
+why = "Wet, soap, rinse, dry."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these steps in order to put on shoes."
+items = ["Put on your socks", "Put on your shoes", "Tie the laces"]
+why = "Socks go on before shoes, and you tie laces last."
+
+[[practice.question]]
+prompt = "Who can follow an algorithm?"
+answer = "A computer or a person"
+wrong = ["Only a computer", "Only a person", "Nobody"]
+why = "Computers and people can both follow exact steps."
+
+[[practice.question]]
+prompt = "Why must the steps be in the right order?"
+answer = "So the task comes out right"
+wrong = ["It does not matter", "To make it longer", "So nobody can follow it"]
+why = "Steps in the wrong order can give the wrong result."
+
+[[practice.question]]
+prompt = "Which of these is an algorithm?"
+answer = "Directions: walk to the corner, turn left, stop at the red door"
+wrong = ["A red door", "The corner of the street"]
+why = "Directions are steps to follow in order."
+
+[[practice.question]]
+prompt = "What should every algorithm do in the end?"
+answer = "Stop"
+wrong = ["Keep going forever", "Start again forever", "Get longer"]
+why = "An algorithm finishes."
